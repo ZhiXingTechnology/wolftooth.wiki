@@ -1,0 +1,1 @@
+The second wiki ,I no idae about wiki`sfuntion.
